@@ -243,7 +243,7 @@ public class Tarea3 {
             System.out.println("El descuento es de "+d);
             System.out.println("El precio final es de "+pf);
         }
-        System.out.println("Quiere ingresar un nuevo mes y año? ");
+        System.out.println("Quiere ingresar un nuevo producto? ");
         pre=lector.next().toUpperCase();
         }while(pre.equals("SI"));
     }
@@ -255,14 +255,14 @@ public class Tarea3 {
             System.out.println("Las figuras permitidas son: Cuadrado, rectangulo y triangulo");
             System.out.println("ingrese alguna para continuar ");
             op=lector.next().toUpperCase();
-            if(op=="CUADRADO"){
+            if(op.equals("CUADRADO")){
                 System.out.println("ingrese un lado");
                 n1=lector.nextDouble();
                 a=n1*n1;
                 p=n1*4;
                 System.out.println("el perimetro es de "+p);
                 System.out.println("el area es de "+a);
-            }else if(op=="RECTANGULO"){
+            }else if(op.equals("RECTANGULO")){
                 System.out.println("ingrese la base ");
                 n1=lector.nextDouble();
                 System.out.println("ingrese la altura ");
@@ -271,7 +271,7 @@ public class Tarea3 {
                 p=(2*n1)+(2*n2);
                 System.out.println("el perimetro es de "+p);
                 System.out.println("el area es de "+a);
-            }else if(op=="TRIANGULO"){
+            }else if(op.equals("TRIANGULO")){
                 System.out.println("ingrese la base ");
                 n1=lector.nextDouble();
                 System.out.println("ingrese la altura ");
